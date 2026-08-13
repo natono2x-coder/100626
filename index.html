@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beni Affeder misin?</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      background: #ffe6f0;
+    }
+
+    .container {
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 42px;
+      color: #ff4f81;
+      margin-bottom: 30px;
+    }
+
+    button {
+      padding: 12px 28px;
+      margin: 0 8px;
+      border: none;
+      border-radius: 12px;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    #yes {
+      background: #ff4f81;
+      color: white;
+    }
+
+    #no {
+      background: #ddd;
+      color: #333;
+    }
+
+    #result {
+      margin-top: 25px;
+      font-size: 30px;
+      font-weight: bold;
+      color: #ff4f81;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Bebeğim beni affeder misin?</h1>
+
+    <button id="yes">Evet</button>
+    <button id="no">Hayır</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script>
+    document.getElementById("yes").addEventListener("click", function() {
+      document.getElementById("result").textContent = "Aferin good girl";
+    });
+
+    document.getElementById("no").addEventListener("click", function() {
+      // Hiçbir şey olmayacak
+    });
+  </script>
+
+</body>
+</html>
